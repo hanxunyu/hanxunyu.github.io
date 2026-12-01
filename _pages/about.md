@@ -70,7 +70,7 @@ If you are interested in any form of academic cooperation with me, please feel f
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/N3D-VLM.png' alt="sym" width="85%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[N3D-VLM: Native 3D Grounding Enables Accurate Spatial Reasoning in Vision-Language Models](https://n3d-vlm.github.io/)
+[N3D-VLM: Native 3D Grounding Enables Accurate Spatial Reasoning in Vision-Language Models](https://arxiv.org/abs/2512.16561)
 
 
 Yuxin Wang, Lei Ke, Boqiang Zhang, Tianyuan Qu, **Hanxun Yu**, Zhenpeng Huang, Meng Yu, Dan Xu, Dong Yu
