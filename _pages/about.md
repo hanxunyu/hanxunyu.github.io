@@ -55,7 +55,7 @@ If you are interested in any form of academic cooperation with me, please feel f
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><video src='images/depthvlm.mp4' poster='images/depthvlm.png' width="85%" autoplay loop muted playsinline preload="metadata"></video></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Unlocking Dense Metric Depth Estimation in VLMs](https://arxiv.org/abs/2605.15876)
+[DepthVLM: Unlocking Dense Metric Depth Estimation in VLMs](https://arxiv.org/abs/2605.15876)
 
 **Hanxun Yu\***, Xuan Qu\*, Yuxin Wang, Jianke Zhu, Lei Ke
 
